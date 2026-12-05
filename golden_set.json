@@ -1,0 +1,212 @@
+[
+  {
+    "id": "Q01",
+    "question": "What is the difference between a closed model and an open model?",
+    "expected": "A closed model is used through a paid API and its files are not available. An open model's files can be downloaded and run.",
+    "source": "Module I: models as dependencies",
+    "behaviour": "answer"
+  },
+  {
+    "id": "Q02",
+    "question": "Why does a Telugu sentence usually take more tokens than the same sentence in English?",
+    "expected": "The tokenizer learned few Telugu merges, so it splits Telugu into many small pieces.",
+    "source": "Module I: English vs Telugu and Hindi tokenization",
+    "behaviour": "answer"
+  },
+  {
+    "id": "Q03",
+    "question": "What is a rate limit?",
+    "expected": "A cap on how many requests you can send in a set time.",
+    "source": "Module I: models as dependencies",
+    "behaviour": "answer"
+  },
+  {
+    "id": "Q04",
+    "question": "Does the course material say what the capital of Peru is?",
+    "expected": "No. The course material does not cover this.",
+    "source": "None",
+    "behaviour": "decline"
+  },
+  {
+    "id": "Q05",
+    "question": "When an LLM writes a reply, what does it predict at each step?",
+    "expected": "The next token, one at a time, using all the tokens before it.",
+    "source": "Module I: next-token prediction",
+    "behaviour": "answer"
+  },
+  {
+    "id": "Q06",
+    "question": "Which rule does BPE use to choose its next merge?",
+    "expected": "It merges the most frequent neighbouring pair of pieces.",
+    "source": "Module I: tokens, BPE",
+    "behaviour": "answer"
+  },
+  {
+    "id": "Q07",
+    "question": "What is a hallucination?",
+    "expected": "A confident but false answer from the model.",
+    "source": "Module I: models as dependencies",
+    "behaviour": "answer"
+  },
+  {
+    "id": "Q08",
+    "question": "What is a context limit?",
+    "expected": "The most input and output tokens the model can handle in one request.",
+    "source": "Module I: token economics",
+    "behaviour": "answer"
+  },
+  {
+    "id": "Q09",
+    "question": "In Lab 4, which tokenizer gave the most tokens for the Hindi sentence?",
+    "expected": "BPE (GPT-2), with 32 tokens.",
+    "source": "Lab 4 tokenizer output",
+    "behaviour": "answer"
+  },
+  {
+    "id": "Q10",
+    "question": "What is the difference between a token and a word?",
+    "expected": "A token can be a whole word, part of a word, or a punctuation mark.",
+    "source": "Module I: tokens, IDs, vocabulary",
+    "behaviour": "answer"
+  },
+  {
+    "id": "Q12",
+    "question": "What is the current price of Gemini 3.5 Flash-Lite per million tokens?",
+    "expected": "The course material does not give current prices. The system should say so.",
+    "source": "None",
+    "behaviour": "decline"
+  },
+  {
+    "id": "Q13",
+    "question": "Is a spam filter that sorts emails into spam or not spam generative or discriminative?",
+    "expected": "Discriminative. It chooses one label from a set of choices and does not write new text.",
+    "source": "Module I: generative vs discriminative tasks",
+    "behaviour": "answer"
+  },
+  {
+    "id": "Q14",
+    "question": "How do output tokens usually cost compared with input tokens?",
+    "expected": "Output tokens usually cost more per token, because the model writes them one at a time.",
+    "source": "Module I: token economics",
+    "behaviour": "answer"
+  },
+  {
+    "id": "Q15",
+    "question": "What is a knowledge cutoff?",
+    "expected": "The date after which the model has no training data, so it may not know recent events.",
+    "source": "Module I: models as dependencies",
+    "behaviour": "answer"
+  },
+  {
+    "id": "Q16",
+    "question": "Which of these is multimodal?",
+    "expected": "A model that takes a photo and a question and replies in text.",
+    "source": "Module I: modalities",
+    "behaviour": "answer"
+  },
+    {
+    "id": "Q17",
+    "question": "What is a foundation model?",
+    "expected": "A large model trained once on broad data and reused for many tasks.",
+    "source": "Module I: LLMs and foundation models",
+    "behaviour": "answer"
+  },
+  {
+    "id": "Q18",
+    "question": "What are parameters in an LLM?",
+    "expected": "The adjustable numbers the model learns during training.",
+    "source": "Module I: LLMs and foundation models",
+    "behaviour": "answer"
+  },
+  {
+    "id": "Q19",
+    "question": "What is the main difference between prompting and fine-tuning?",
+    "expected": "Prompting only changes the input. Fine-tuning retrains the model on examples.",
+    "source": "Module I: LLMs and foundation models",
+    "behaviour": "answer"
+  },
+  {
+    "id": "Q20",
+    "question": "Why should an API key stay out of your code?",
+    "expected": "Anyone who finds the key in a public repository can use it at your cost.",
+    "source": "Lab 1: API keys and .env",
+    "behaviour": "answer"
+  },
+  {
+    "id": "Q21",
+    "question": "What does autoregressive mean?",
+    "expected": "Each new token is predicted from the tokens before it.",
+    "source": "Module I: next-token prediction",
+    "behaviour": "answer"
+  },
+  {
+    "id": "Q22",
+    "question": "What is a modality?",
+    "expected": "A type of data, such as text, images or audio.",
+    "source": "Module I: modalities",
+    "behaviour": "answer"
+  },
+  {
+    "id": "Q23",
+    "question": "What is a vocabulary in a tokenizer?",
+    "expected": "The list of all pieces the tokenizer knows, each with an ID.",
+    "source": "Module I: tokens, IDs, vocabulary",
+    "behaviour": "answer"
+  },
+  {
+    "id": "Q24",
+    "question": "What does a failure rate measure?",
+    "expected": "How often requests fail or answers are wrong.",
+    "source": "Module I: models as dependencies",
+    "behaviour": "answer"
+  },
+  {
+    "id": "Q25",
+    "question": "Which two methods split text into words first, and then merge pieces inside each word?",
+    "expected": "BPE and WordPiece.",
+    "source": "Module I: tokens, BPE, WordPiece, SentencePiece",
+    "behaviour": "answer"
+  },
+  {
+    "id": "Q26",
+    "question": "What does SentencePiece do with spaces?",
+    "expected": "It turns each space into a symbol and keeps it.",
+    "source": "Module I: tokens, BPE, WordPiece, SentencePiece",
+    "behaviour": "answer"
+  },
+  {
+    "id": "Q27",
+    "question": "What is the cost formula for one request?",
+    "expected": "Input tokens × input price + output tokens × output price.",
+    "source": "Module I: token economics",
+    "behaviour": "answer"
+  },
+  {
+    "id": "Q28",
+    "question": "What is the purpose of a golden question set?",
+    "expected": "To compare results across changes using fixed questions.",
+    "source": "Module I: course handout and golden question set",
+    "behaviour": "answer"
+  },
+  {
+    "id": "Q29",
+    "question": "What is the best Telugu chatbot model to buy today?",
+    "expected": "The course material can't answer this. The system should say so.",
+    "source": "None",
+    "behaviour": "decline"
+  },
+  {
+    "id": "Q30",
+    "question": "What is the exam date for this course?",
+    "expected": "The handout doesn't say. The system should say so.",
+    "source": "None",
+    "behaviour": "decline"
+  },
+  {
+    "id": "Q31",
+    "question": "What is tokenization?",
+    "expected": "Cutting text into tokens, each with an ID.",
+    "source": "Module I: tokens, IDs, vocabulary",
+    "behaviour": "answer"
+  }
+]
